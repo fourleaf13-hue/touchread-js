@@ -1,0 +1,26 @@
+{
+  "name": "touchread-js-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Open-source read-aloud engine for tappable, word-synchronized children's reading experiences.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace apps/demo-reader run dev",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "echo \"Add ESLint when project rules are finalized\""
+  },
+  "keywords": [
+    "read-aloud",
+    "tts",
+    "children-reading",
+    "pdf-reader",
+    "word-highlighting",
+    "education",
+    "accessibility"
+  ]
+}
