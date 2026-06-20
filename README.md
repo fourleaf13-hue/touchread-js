@@ -4,6 +4,8 @@ TouchRead.js is an open-source engine for creating tappable, word-synchronized r
 
 It helps developers, teachers, and small education teams build interactive reading tools with sentence-level playback, word-level pronunciation, synchronized highlighting, and a global slow-speed mode.
 
+Live demo: <https://touchread-js-demo-reader-nnnt.vercel.app>
+
 ## Why this exists
 
 Many read-aloud tools are closed, expensive, or limited to proprietary content. Teachers and parents often have PDFs, scanned pages, or self-made worksheets that cannot be turned into a precise tappable reading experience without heavy manual work.
