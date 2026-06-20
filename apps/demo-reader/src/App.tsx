@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { TouchReadPageView } from "@touchread/react-reader";
-import "@touchread/react-reader/src/styles.css";
+import "../../../packages/react-reader/src/styles.css";
 import { samplePage } from "./samplePage";
 import "./app.css";
 
